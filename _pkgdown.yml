@@ -6,6 +6,10 @@ url: https://kjhealy.github.io/nychex/
 
 template:
   bootstrap: 5
+  opengraph:
+    image:
+      src: man/figures/nychex.png
+      alt: "nychex hex logo: a map of New York City as a grid of hexagons coloured by borough."
   bslib:
     base_font: {google: "IBM Plex Sans"}
     heading_font: {google: "IBM Plex Sans"}
